@@ -1,5 +1,23 @@
 [
   {
+    "id": "th-rit-U7T17KKKBH",
+    "title": "\u0d28\u0d2e\u0d4d\u0d2e\u0d33\u0d3f\u0d24\u0d46\u0d24\u0d4d\u0d30 \u0d15\u0d23\u0d4d\u0d1f\u0d24\u0d3e: RIT step challenge",
+    "description": "\u0d28\u0d2e\u0d4d\u0d2e\u0d33\u0d3f\u0d24\u0d4d \u0d0e\u0d24\u0d4d\u0d30 \u0d15\u0d23\u0d4d\u0d1f\u0d24\u0d3e! \ud83d\ude09\n\n\ud83d\udeb6 RIT STEP CHALLENGE \ud83d\udeb6\n\nA theme-based fitness activity designed to track your daily steps from Day 1 of the challenge until January 31, 2027, right here at the RIT campus!\n\nEvery step counts\ud83d\udcaa\n\nLog your daily activity in our group, keep track of your progress, and be a part of this movement.\nJoin the WhatsApp group using Join now button.\nLet's get moving. Let's get tracked\ud83d\ude4c",
+    "date_time": "Dec 15, 2026 \u2022 6:30 PM IST",
+    "raw_date": "2026-12-15T18:30:00Z",
+    "location": "Google Meet Virtual Session",
+    "capacity": 80,
+    "registered_count": 0,
+    "is_open": true,
+    "is_collab": true,
+    "is_upcoming": true,
+    "source": "tinkerhub",
+    "event_type": "Bootcamp",
+    "meet_url": "https://chat.whatsapp.com/JW4cKYu8SrtIxnDK70WOpO?s=cl&p=a&iam=2",
+    "event_url": "https://tinkerhub.org/events/U7T17KKKBH",
+    "banner_url": "https://appbucket-hoomans.s3.ap-south-1.amazonaws.com/17971806653365533331000527974.png"
+  },
+  {
     "id": "th-rit-F4NRZMZDY3",
     "title": "O Penn Mic",
     "description": "O-Penn Mic: Sports, Fitness & Interactive Media\n\nWhat does it mean to experience sports beyond the field? From the role of fitness in our everyday lives to how technology is transforming the way we play, connect, and engage with sports, there\u2019s so much to explore. This edition is all about sharing perspectives, discovering new possibilities, and reimagining sports through the lens of women, fitness, and interactive media. No pressure to be an expert. Just curiosity, conversations, and a mic to share your thoughts.",
@@ -20,7 +38,7 @@
   {
     "id": "th-rit-FVPO7JMGH5",
     "title": "Useless Projects 3.0 : Celebration Meetup",
-    "description": "Some ideas were crazy, some projects made no sense, and some creations left us wondering, \"Why did we even build this?\" But that's what made *Useless Projects 3.0* so much fun! \ud83d\udc7e\n\n The hackathon may be over, but the memories and madness deserve to be celebrated. Let's get together, relive those moments, share some laughs and celebrate everything we created just for the fun of it.\n\n\ud83d\udcc5 *15 December | Tuesday* \n\u23f0 *4:15 PM* \n\ud83d\udccd *CSE Department* \n\n Exclusively for Useless Projects 3.0 participants!\n\n Let's celebrate!\ud83d\udc9c",
+    "description": "Some ideas were crazy, some projects made no sense, and some creations left us wondering, \"Why did we even build this?\" But that's what made *Useless Projects 3.0* so much fun! \ud83d\udc7e\n\n The hackathon may be over, but the memories and madness deserve to be celebrated. Let's get together, relive those moments, share some laughs and celebrate everything we created just for the fun of it.\n\n\ud83d\udcc5 *14 December | Tuesday* \n\u23f0 *4:15 PM* \n\ud83d\udccd *CSE Department* \n\n Exclusively for Useless Projects 3.0 participants!\n\n Let's celebrate!\ud83d\udc9c",
     "date_time": "Dec 14, 2026 \u2022 10:45 AM IST",
     "raw_date": "2026-12-14T10:45:00Z",
     "location": "CSE Department ",
@@ -376,23 +394,5 @@
     "meet_url": null,
     "event_url": "https://tinkerhub.org/events/Y8UAY9PC25",
     "banner_url": "https://appbucket-hoomans.s3.ap-south-1.amazonaws.com/17684146089918594651000333494.png"
-  },
-  {
-    "id": "th-rit-79CQZLEWAW",
-    "title": "Shitty First Drafts",
-    "description": "Shitty First Drafts is a non-technical session focused on taking the first step without waiting for perfection.\nThis exclusive workshop is part of the Beyond the Blueprint series and is meant for anyone feeling stuck at the starting line.\nLimited seats available, and the session will not be repeated until next year.",
-    "date_time": "Jan 9, 2026 \u2022 7:40 AM IST",
-    "raw_date": "2026-01-09T07:40:00Z",
-    "location": "CSE Seminar Hall",
-    "capacity": 3181,
-    "registered_count": 0,
-    "is_open": true,
-    "is_collab": true,
-    "is_upcoming": false,
-    "source": "tinkerhub",
-    "event_type": "Workshop",
-    "meet_url": null,
-    "event_url": "https://tinkerhub.org/events/79CQZLEWAW",
-    "banner_url": "https://appbucket-hoomans.s3.ap-south-1.amazonaws.com/1767717436038731535shitty.png"
   }
 ]
