@@ -2,7 +2,7 @@
   {
     "id": "th-rit-U7T17KKKBH",
     "title": "\u0d28\u0d2e\u0d4d\u0d2e\u0d33\u0d3f\u0d24\u0d46\u0d24\u0d4d\u0d30 \u0d15\u0d23\u0d4d\u0d1f\u0d24\u0d3e: RIT step challenge",
-    "description": "\u0d28\u0d2e\u0d4d\u0d2e\u0d33\u0d3f\u0d24\u0d4d \u0d0e\u0d24\u0d4d\u0d30 \u0d15\u0d23\u0d4d\u0d1f\u0d24\u0d3e! \ud83d\ude09\n\n\ud83d\udeb6 RIT STEP CHALLENGE \ud83d\udeb6\n\nA theme-based fitness activity designed to track your daily steps from Day 1 of the challenge until January 31, 2027, right here at the RIT campus!\n\nEvery step counts\ud83d\udcaa\n\nLog your daily activity in our group, keep track of your progress, and be a part of this movement.\nJoin the WhatsApp group using Join now button.\nLet's get moving. Let's get tracked\ud83d\ude4c",
+    "description": "\u0d28\u0d2e\u0d4d\u0d2e\u0d33\u0d3f\u0d24\u0d4d \u0d0e\u0d24\u0d4d\u0d30 \u0d15\u0d23\u0d4d\u0d1f\u0d24\u0d3e! \ud83d\ude09\n\n\ud83d\udeb6 RIT STEP CHALLENGE \ud83d\udeb6\n\nA theme-based fitness activity designed to track your daily steps from Day 1 of the challenge until January 31, 2027, right here at the RIT campus!\n\nJoin the WhatsApp group using Join now button\n\nEvery step counts\ud83d\udcaa\n\nLog your daily activity in our group, keep track of your progress, and be a part of this movement.\nLet's get moving. Let's get tracked\ud83d\ude4c",
     "date_time": "Dec 15, 2026 \u2022 6:30 PM IST",
     "raw_date": "2026-12-15T18:30:00Z",
     "location": "Google Meet Virtual Session",
@@ -18,6 +18,24 @@
     "banner_url": "https://appbucket-hoomans.s3.ap-south-1.amazonaws.com/17971806653365533331000527974.png"
   },
   {
+    "id": "th-rit-EDU0XCCR44",
+    "title": "Christmas Photography Competition\ud83c\udf84",
+    "description": "Put your photography on Wikipedia. Literally. \ud83d\udcf8\n\nFOSS RIT \u00d7 TinkerHub RIT is hosting a campus photography contest to update RIT Kottayam\u2019s official Wikipedia page. Capture the best moments of this beautiful Christmas season\u2014the top shots go on Wikimedia Commons and straight onto Wikipedia with your credit.\n\ud83d\uddd3\ufe0f Deadline: 26/12/2026",
+    "date_time": "Dec 15, 2026 \u2022 6:30 PM IST",
+    "raw_date": "2026-12-15T18:30:00Z",
+    "location": "Submission via Google form",
+    "capacity": 80,
+    "registered_count": 0,
+    "is_open": true,
+    "is_collab": true,
+    "is_upcoming": true,
+    "source": "tinkerhub",
+    "event_type": "Bootcamp",
+    "meet_url": null,
+    "event_url": "https://tinkerhub.org/events/EDU0XCCR44",
+    "banner_url": "https://appbucket-hoomans.s3.ap-south-1.amazonaws.com/17973083126818007461000528372.jpg"
+  },
+  {
     "id": "th-rit-F4NRZMZDY3",
     "title": "O Penn Mic",
     "description": "O-Penn Mic: Sports, Fitness & Interactive Media\n\nWhat does it mean to experience sports beyond the field? From the role of fitness in our everyday lives to how technology is transforming the way we play, connect, and engage with sports, there\u2019s so much to explore. This edition is all about sharing perspectives, discovering new possibilities, and reimagining sports through the lens of women, fitness, and interactive media. No pressure to be an expert. Just curiosity, conversations, and a mic to share your thoughts.",
@@ -28,7 +46,7 @@
     "registered_count": 0,
     "is_open": true,
     "is_collab": true,
-    "is_upcoming": true,
+    "is_upcoming": false,
     "source": "tinkerhub",
     "event_type": "Talk Session",
     "meet_url": "https://meet.google.com/ygy-sxcv-chb",
@@ -46,7 +64,7 @@
     "registered_count": 0,
     "is_open": true,
     "is_collab": true,
-    "is_upcoming": true,
+    "is_upcoming": false,
     "source": "tinkerhub",
     "event_type": "Meetup",
     "meet_url": null,
@@ -376,23 +394,5 @@
     "meet_url": "http://meet.google.com/ikx-mcme-qgx",
     "event_url": "https://tinkerhub.org/events/6NPHVEYNSC",
     "banner_url": "https://appbucket-hoomans.s3.ap-south-1.amazonaws.com/1769781795677737341git-preevent.png"
-  },
-  {
-    "id": "th-rit-Y8UAY9PC25",
-    "title": "Inside Out",
-    "description": "Let us think something out of the box. No AI,no Mobile phones, nothing.... Come with a mind to open up your thoughts",
-    "date_time": "Jan 16, 2026 \u2022 7:20 AM IST",
-    "raw_date": "2026-01-16T07:20:00Z",
-    "location": "CS Seminar Hall",
-    "capacity": 80,
-    "registered_count": 0,
-    "is_open": true,
-    "is_collab": true,
-    "is_upcoming": false,
-    "source": "tinkerhub",
-    "event_type": "Talk Session",
-    "meet_url": null,
-    "event_url": "https://tinkerhub.org/events/Y8UAY9PC25",
-    "banner_url": "https://appbucket-hoomans.s3.ap-south-1.amazonaws.com/17684146089918594651000333494.png"
   }
 ]
