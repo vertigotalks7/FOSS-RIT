@@ -31,7 +31,7 @@
     "is_upcoming": false,
     "source": "tinkerhub",
     "event_type": "Bootcamp",
-    "meet_url": "https://chat.whatsapp.com/JW4cKYu8SrtIxnDK70WOpO?s=cl&p=a&iam=2",
+    "meet_url": "https://chat.whatsapp.com/LbaFOXPOf4b46aLUZwrgn0?s=cl&p=a&iam=2",
     "event_url": "https://tinkerhub.org/events/U7T17KKKBH",
     "banner_url": "https://appbucket-hoomans.s3.ap-south-1.amazonaws.com/17971806653365533331000527974.png"
   },
@@ -394,23 +394,5 @@
     "meet_url": "https://meet.google.com/gmc-qjzn-toa",
     "event_url": "https://tinkerhub.org/events/1M5OKI6EJB",
     "banner_url": "https://appbucket-hoomans.s3.ap-south-1.amazonaws.com/17701903219297940591000340682.jpg"
-  },
-  {
-    "id": "th-rit-6NPHVEYNSC",
-    "title": "Git.Set.Goooo\ud83d\udc83",
-    "description": "This hands-on workshop introduces participants to GitHub, one of the most widely used platforms for version control and collaborative software development. The session will cover the fundamentals of Git and GitHub, helping participants understand how to manage code, track changes, and collaborate efficiently on projects.",
-    "date_time": "Feb 3, 2026 \u2022 1:30 PM IST",
-    "raw_date": "2026-02-03T13:30:00Z",
-    "location": "Google Meet Virtual Session",
-    "capacity": 80,
-    "registered_count": 0,
-    "is_open": true,
-    "is_collab": true,
-    "is_upcoming": false,
-    "source": "tinkerhub",
-    "event_type": "Workshop",
-    "meet_url": "http://meet.google.com/ikx-mcme-qgx",
-    "event_url": "https://tinkerhub.org/events/6NPHVEYNSC",
-    "banner_url": "https://appbucket-hoomans.s3.ap-south-1.amazonaws.com/1769781795677737341git-preevent.png"
   }
 ]
